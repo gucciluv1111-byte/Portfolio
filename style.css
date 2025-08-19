@@ -1,0 +1,204 @@
+/* Modern, responsive styles for index.html */
+
+:root {
+    --primary: #2d6cdf;
+    --primary-dark: #1a4fa0;
+    --background: #f9f9f9;
+    --white: #fff;
+    --gray: #eee;
+    --text: #222;
+    --text-light: #555;
+    --radius: 12px;
+    --shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+header {
+    background: var(--primary);
+    color: var(--white);
+    padding: 2.5rem 1rem 2rem 1rem;
+    text-align: center;
+    border-bottom-left-radius: var(--radius);
+    border-bottom-right-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+header img {
+    border-radius: 50%;
+    margin-top: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 4px solid var(--white);
+}
+
+nav {
+    background: var(--white);
+    margin: 0 auto;
+    max-width: 800px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-top: -1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 1rem 0;
+}
+
+nav a {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a:focus {
+    background: var(--primary);
+    color: var(--white);
+    outline: none;
+}
+
+main {
+    max-width: 800px;
+    margin: 2.5rem auto 2rem auto;
+    background: var(--white);
+    padding: 2.5rem 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+section, aside {
+    flex: 1 1 250px;
+    min-width: 250px;
+}
+
+aside {
+    background: var(--gray);
+    padding: 1.5rem 1rem;
+    border-radius: var(--radius);
+    margin-top: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: var(--primary);
+    margin-bottom: 0.7rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+    color: var(--primary-dark);
+}
+
+ul {
+    padding-left: 1.2rem;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+
+button:hover,
+button:focus {
+    background: var(--primary-dark);
+    outline: none;
+}
+
+footer {
+    text-align: center;
+    padding: 1.2rem 0 1rem 0;
+    background: var(--gray);
+    color: var(--text-light);
+    margin-top: 2rem;
+    font-size: 1rem;
+    border-top-left-radius: var(--radius);
+    border-top-right-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+    nav ul {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 1.5rem 0 1rem 0;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    main {
+        padding: 1.2rem 0.5rem;
+    }
+    aside {
+        margin-top: 1.5rem;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.5rem 0;
+    }
+}

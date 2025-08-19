@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+    <header>
+        <h1>Latifah Mohammed</h1>
+        <p>Web Developer & Designer</p>
+        <img src="profile.jpg" alt="Latifah's profile photo" width="120" height="120">
+    </header>
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="about" tabindex="-1">
+            <h2>About Me</h2>
+            <p>Hello! I'm Latifah, a passionate web developer with experience in building modern websites and applications.</p>
+        </section>
+        <section id="projects" tabindex="-1">
+            <h2>Projects</h2>
+            <!-- Toggle button for projects -->
+            <button id="toggle-projects" aria-expanded="true" aria-controls="projects-list">Hide Projects</button>
+            <ul id="projects-list">
+                <li>
+                    <strong>Portfolio Website</strong> - A personal website to showcase my work.
+                </li>
+                <li>
+                    <strong>Blog Platform</strong> - A simple blog built with HTML, CSS, and JavaScript.
+                </li>
+            </ul>
+        </section>
+        <aside aria-label="Skills">
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+            </ul>
+        </aside>
+    </main>
+    <footer>
+        <section id="contact" tabindex="-1">
+            <h2>Contact</h2>
+            <p>Email: latifah@example.com</p>
+        </section>
+        <p>&copy; 2024 Latifah</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
